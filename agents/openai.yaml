@@ -1,0 +1,4 @@
+interface:
+  display_name: "Word MathType DOCX"
+  short_description: "Convert Word formulas to MathType OLE."
+  default_prompt: "Convert this Word document's formulas to MathType OLE, fix common MathML conversion defects, convert curated inline math, and render-check the DOCX."

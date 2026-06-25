@@ -1,0 +1,17 @@
+*.exe
+*.dll
+*.pdb
+*.pyc
+__pycache__/
+.gate/
+outputs/
+*.docx
+*.docm
+*.dotm
+*.pdf
+*.png
+*.wmf
+*.tsv
+*.json
+!agents/openai.yaml
+
