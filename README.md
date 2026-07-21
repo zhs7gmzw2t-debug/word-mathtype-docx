@@ -1,5 +1,7 @@
 # Word MathType DOCX
 
+[中文说明](README.zh-CN.md)
+
 Codex skill and helper scripts for converting Word native equations in `.docx`
 files into editable MathType `Equation.DSMT4` OLE objects, with structural and
 rendered-output QA.
