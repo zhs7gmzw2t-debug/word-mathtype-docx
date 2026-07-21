@@ -86,3 +86,7 @@ python "$skill\scripts\prepare_mathtype_ole_formulas.py" `
 ## 通用性与边界
 
 核心公式转换流程对 Word 原生 OMML 公式相对通用；但正文 inline 数学没有天然结构边界，必须结合具体稿件做白名单。对于新论文或新符号体系，建议先小范围试跑，再补充 MathML normalization 规则。
+
+## 许可证
+
+本项目使用 MIT License，见 [LICENSE](LICENSE)。

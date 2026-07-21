@@ -90,3 +90,7 @@ On the originating Windows machine:
 
 These timings are machine and document dependent.
 
+## License
+
+MIT. See [LICENSE](LICENSE).
+
